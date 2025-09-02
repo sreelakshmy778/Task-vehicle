@@ -1,0 +1,14 @@
+h1{
+    color:red
+}
+.home-container {
+  height: 86vh; /* full screen height */
+  background-image: url("https://hatchwise-uploads.s3.us-east-2.amazonaws.com/assets/contests/entries/L975725-20170505020417.png"); /* put your image in public/images folder */
+  background-size: cover;   /* make it cover the screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

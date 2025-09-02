@@ -1,0 +1,73 @@
+/* * Center the form on the page */ 
+.pregister {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Form container */
+form {
+  margin-top:50px;
+  border: 2px solid #444;
+  padding: 30px;
+  padding: 50px;
+  width: 400px;
+  display: flex;
+  height:400px;
+  flex-direction: column;
+  gap: 20px;           /* space between rows */
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Container for each label + input pair */
+.form-row {
+  display: flex;
+  flex-direction: column;  /* label on top of input */
+  gap: 8px;                /* space between label and input */
+}
+
+/* Labels */
+.label {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  text-align:left;
+}
+
+/* Input fields */
+.input {
+  width: 300px;             /* full width inside form-row */
+  height: 35px;
+  margin-left:120px;
+  margin-top:-32px;
+  padding: 8px;
+  border: 2px solid #aaa;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Select field styling */
+select.input {
+  height: 40px;
+}
+
+/* Button styling */
+#update {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: rgb(9, 9, 99);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button#update:hover {
+  background-color: rgb(40, 40, 140);
+}

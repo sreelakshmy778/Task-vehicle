@@ -1,0 +1,10 @@
+nav{
+    border:2px solid rgb(237, 228, 228);
+    height:70px !important;
+    background-color:rgb(14, 14, 52) !important;
+    font-size:25px;
+    font-weight:bold;
+    padding-top:20px;
+    text-align:"left"
+    
+}
